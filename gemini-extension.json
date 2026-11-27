@@ -1,0 +1,10 @@
+{
+  "name": "worldstroll",
+  "version": "1.0.0",
+  "description": "Country guides and geography games: country of the day, flags, maps and facts.",
+  "mcpServers": {
+    "worldstroll": {
+      "httpUrl": "https://worldstroll.com/mcp"
+    }
+  }
+}
